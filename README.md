@@ -7,6 +7,9 @@ O objetivo é desenvolver minha capacidade de resolução de problemas, lógica 
 OBJETIVOS
 
 Manter consistência na prática de programação.
+
 Melhorar raciocínio lógico.
+
 Estudar estruturas de dados e algoritmos.
+
 Aprimorar a eficiência das soluções.
